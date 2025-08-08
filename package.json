@@ -1,0 +1,35 @@
+{
+  "name": "nightlife-coordination-app",
+  "version": "0.0.1",
+  "description": "Nightlife Coordination App",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "bcrypt": "^5.1.1",
+    "body-parser": "^1.19.0",
+    "cors": "^2.8.5",
+    "express": "^4.17.1",
+    "jsonwebtoken": "^8.5.1",
+    "mongoose": "^5.12.13",
+    "socket.io": "^4.0.0"  
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/nightlife-coordination-app.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/nightlife-coordination-app/issues"
+  },
+  "homepage": "https://github.com/yourusername/nightlife-coordination-app#readme",
+  "author": "Your Name <your.email@example.com>",
+  "keywords": [
+    "node",
+    "express",
+    "mongoose",
+    "bcrypt",
+    "jsonwebtoken"
+  ],
+  "license": "MIT"
+}

@@ -1,0 +1,32 @@
+body {
+  font-family: Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  margin: 0;
+}
+
+#app {
+  text-align: center;
+}
+
+#stock-symbol {
+  margin: 10px;
+  padding: 5px;
+}
+
+#add-stock {
+  margin: 10px;
+  padding: 5px;
+}
+
+#stock-list {
+  margin: 20px 0;
+}
+
+#chart {
+  width: 80%;
+  height: 400px;
+}
